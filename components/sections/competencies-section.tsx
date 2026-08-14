@@ -19,7 +19,7 @@ export function CompetenciesSection() {
         <div className="flex items-center justify-center gap-3 mb-12">
           <StarDoodle className="text-[var(--margin-red)] animate-float" size={32} />
           <h2 className="font-heading text-5xl md:text-7xl font-bold text-[var(--ink)] text-center">
-            <ViewportTypewriter text="O que eu entrego" speed={50} showCursor={false} />
+            <ViewportTypewriter text="Experiência" speed={50} showCursor={false} />
           </h2>
           <StarDoodle className="text-[var(--pen-blue)] animate-float" size={32} />
         </div>

@@ -6,7 +6,7 @@ const nextConfig = {
     unoptimized: true,
   },
   // GitHub Pages base path
-  basePath: process.env.NODE_ENV === 'production' ? '/portfolio' : '',
+  basePath: '',
 }
 
 export default nextConfig

@@ -45,7 +45,7 @@ export function PolaroidAvatar({ size = 220 }: PolaroidAvatarProps) {
           }}
         >
           <img
-            src="/portfolio/sticker-icons/profile-photo.png"
+            src="/sticker-icons/profile-photo.png"
             alt={profile.name}
             className="absolute inset-0 w-full h-full object-cover"
             loading="eager"

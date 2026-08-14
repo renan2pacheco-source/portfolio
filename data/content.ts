@@ -1,6 +1,6 @@
 // =============================================================
 // CONTEÚDO DO PORTFÓLIO — Renan Nunes Pacheco
-// Edite aqui pra atualizar o site.
+// Edite aqui pra atualizar o site focado em Educação Física.
 // =============================================================
 
 export const profile = {
@@ -28,27 +28,28 @@ export const profile = {
 // Hero — texto exibido na capa
 export const hero = {
   greeting: 'Olá, eu sou',
-  subtitle: 'Desenvolvedor | Criativo | Solucionador',
+  subtitle: 'Educação Física | Nutrição',
   description:
-    'Transformo ideias em soluções digitais com criatividade, foco em detalhes e paixão pelo que faço.',
-  ctaPrimary: 'Ver meu trabalho',
+    'Foco em musculação prática, reabilitação física adaptada, atendimento de populações especiais e otimização operacional com tecnologia.',
+  ctaPrimary: 'Experiência',
   ctaSecondary: 'Baixar CV',
-  availableBadge: 'Disponível para oportunidades',
+  availableBadge: 'Disponível como Instrutor / Personal',
 }
 
 // Sobre — texto corrido, sem repetir skills
 export const about = {
-  intro: 'Sou um profissional apaixonado por tecnologia e por resolver problemas reais.',
+  intro: 'Saúde e Movimento.',
   paragraphs: [
-    'Cursando Nutrição e Educação Física, com perfil autodidata em tecnologia. Aprendi a usar ferramentas de produtividade, IA, design, planilhas e programação básica de forma independente.',
-    'Tecnologia, pra mim, é ferramenta de trabalho: uso pra organizar informações, automatizar tarefas, criar documentos, apoiar atendimento e melhorar processos do dia a dia.',
+    'Estudante de Bacharelado em Educação Física e Nutrição na UniCesumar. Praticante há 8 anos de musculação, atuo há 4 anos com atendimento personalizado, montagem de treinos, hipertrofia e emagrecimento.',
+    'Especializado na prescrição adaptada para populações especiais (idosos, obesos e limitações articulares), garantindo biomecânica correta e segurança.',
+    'Diferencial prático em vendas, negociação direta e atendimento ao cliente. Utilizo Inteligência Artificial para agilizar a criação de rotinas administrativas, planilhas avançadas de progresso e design gráfico promocional (Canva/Figma).'
   ],
   qualities: [
-    'Comunicação clara',
-    'Pensamento analítico',
-    'Organização',
-    'Aprendizado contínuo',
-    'Foco em resultado',
+    'Atendimento & Vendas',
+    'Biomecânica & Segurança',
+    'Idosos & Limitados Físicos',
+    'Automação por IA',
+    'Design Gráfico (Redes)',
   ],
 }
 
@@ -57,7 +58,7 @@ export const about = {
 export const navLinks = [
   { name: 'Sobre', href: '#sobre' },
   { name: 'Habilidades', href: '#habilidades' },
-  { name: 'O que entrego', href: '#entrego' },
+  { name: 'Experiência', href: '#entrego' },
   { name: 'Contato', href: '#contato' },
 ]
 
@@ -67,139 +68,80 @@ export const navLinks = [
 export const skills = [
   // --- Em uso atual (daily driver) ---
   {
-    name: 'OpenCode CLI',
-    description: 'Coding agent via terminal',
-    iconKey: 'opencode',
+    name: 'Prescrição de Treino',
+    description: 'Periodização científica',
+    iconKey: 'word',
     current: true,
   },
   {
-    name: 'Hermes Agent',
-    description: 'Agente de IA local com TUI',
-    iconKey: 'hermes',
-    current: true,
-  },
-  {
-    name: 'CachyOS Linux',
-    description: 'Arch-based, otimizado p/ performance',
-    iconKey: 'cachyos',
-    current: true,
-  },
-  {
-    name: 'VS Code',
-    description: 'Editor principal',
+    name: 'Biomecânica Aplicada',
+    description: 'Segurança e correções físicas',
     iconKey: 'vscode',
     current: true,
   },
   {
-    name: 'GitHub',
-    description: 'Versionamento e deploy',
-    iconKey: 'github',
+    name: 'Populações Especiais',
+    description: 'Idosos, obesos e limitação de articulações',
+    iconKey: 'googledocs',
     current: true,
   },
   {
-    name: 'Vercel',
-    description: 'Hosting e preview deploys',
-    iconKey: 'vercel',
+    name: 'Atendimento & Vendas',
+    description: 'Comunicação e captação de alunos',
+    iconKey: 'opencode',
     current: true,
   },
   {
-    name: 'TypeScript',
-    description: 'Linguagem principal',
-    iconKey: 'typescript',
+    name: 'Inteligência Artificial',
+    description: 'Automação de rotinas com IA',
+    iconKey: 'chatgpt',
     current: true,
   },
   {
-    name: 'Python',
-    description: 'Scripts e automação',
-    iconKey: 'python',
-    current: true,
-  },
-  {
-    name: 'HTML',
-    description: 'Estruturação',
-    iconKey: 'html',
-    current: true,
-  },
-  {
-    name: 'JavaScript',
-    description: 'Lógica de front',
-    iconKey: 'javascript',
+    name: 'Design Gráfico & Social',
+    description: 'Materiais visuais no Figma/Canva',
+    iconKey: 'figma',
     current: true,
   },
 
   // --- Experiência anterior ---
-  { name: 'Windows',       iconKey: 'windows',     current: false },
-  { name: 'AnyDesk',       iconKey: 'anydesk',     current: false },
-  { name: 'Word',          iconKey: 'word',        current: false },
-  { name: 'Excel',         iconKey: 'excel',       current: false },
-  { name: 'PowerPoint',    iconKey: 'powerpoint',  current: false },
-  { name: 'Google Docs',   iconKey: 'googledocs',  current: false },
-  { name: 'ChatGPT',       iconKey: 'chatgpt',     current: false },
   { name: 'Canva',         iconKey: 'canva',       current: false },
   { name: 'Figma',         iconKey: 'figma',       current: false },
-  { name: 'CSS',           iconKey: 'css',         current: false },
-  { name: 'SQLite',        iconKey: 'sqlite',      current: false },
-  { name: 'AutoCAD',       iconKey: 'autocad',     current: false },
+  { name: 'Illustrator',   iconKey: 'illustrator', current: false },
+  { name: 'Excel / Sheets',iconKey: 'excel',       current: false },
+  { name: 'Windows',       iconKey: 'windows',     current: false },
 ]
 
 // =============================================================
-// COMPETÊNCIAS — onde gero resultado pra empresa
+// COMPETÊNCIAS / EXPERIÊNCIA PROFISSIONAL
 // =============================================================
 export const competencies = [
   {
-    name: 'Suporte técnico & atendimento',
+    name: '2022 - Presente: Atendimento & Prescrição',
     description:
-      'Resolvo problemas técnicos de pessoas com comunicação clara, paciência e foco em continuidade do trabalho.',
-    tags: ['Comunicação', 'Paciência', 'Resolução'],
+      '4 anos de atendimento personalizado e acompanhamento prático na montagem de rotinas p/ hipertrofia e emagrecimento.',
+    tags: ['Personal', 'Treinamento', 'Acompanhamento'],
     color: 'yellow',
   },
   {
-    name: 'Vendas & relacionamento',
+    name: '2023 - Presente: Populações Especiais',
     description:
-      'Identifico necessidade, conduzo negociação e faço pós-atendimento pra melhorar conversão e confiança.',
-    tags: ['Vendas', 'Negociação', 'Pós-venda'],
+      'Fortalecimento e treino adaptado com excelente taxa de adesão para idosos, obesos e reabilitação de articulações.',
+    tags: ['Segurança', 'Idosos', 'Adaptação'],
     color: 'pink',
   },
   {
-    name: 'Criação de websites',
+    name: '2022 - Presente: Vendas & Negociação',
     description:
-      'Desenvolvo sites estáticos e portfólios com TypeScript, React e Next.js — do design ao deploy.',
-    tags: ['React', 'Next.js', 'TypeScript'],
+      'Atuação ativa no relacionamento com o cliente, fechamento de planos personalizados e pós-atendimento dinâmico.',
+    tags: ['Vendas', 'Atendimento', 'Fidelização'],
     color: 'blue',
   },
   {
-    name: 'CRM & automação',
+    name: '2024 - Presente: Gestão & Automação IA',
     description:
-      'Organizo contatos, oportunidades e rotinas em CRMs. Automatizo fluxos pra reduzir trabalho manual.',
-    tags: ['CRM', 'Automação', 'Planilhas'],
-    color: 'green',
-  },
-  {
-    name: 'Agentes de IA',
-    description:
-      'Crio agentes especializados com LLMs e TUIs, integrando ao fluxo real de trabalho com Hermes e OpenCode.',
-    tags: ['IA Generativa', 'TUI', 'Integração'],
-    color: 'yellow',
-  },
-  {
-    name: 'Design gráfico',
-    description:
-      'Crio materiais visuais com Canva, Figma e Illustrator — peças para redes, apresentação e identidade.',
-    tags: ['Canva', 'Figma', 'Illustrator'],
-    color: 'pink',
-  },
-  {
-    name: 'Melhoria de processos',
-    description:
-      'Mapeio tarefas repetitivas, organizo etapas e proponho formas simples de reduzir retrabalho e atrasos.',
-    tags: ['Processos', 'Organização', 'Produtividade'],
-    color: 'blue',
-  },
-  {
-    name: 'Rotinas operacionais',
-    description:
-      'Apoio operação de campo: leitura de plantas, medições, pavimentação urbana e acompanhamento de demandas.',
-    tags: ['Operação', 'Pavimentação', 'Campo'],
+      'Criação de artes para redes sociais (Canva/Figma), automações por Inteligência Artificial e controle de dados.',
+    tags: ['Design', 'Social Media', 'Produtividade'],
     color: 'green',
   },
 ]
@@ -209,16 +151,16 @@ export const competencies = [
 // =============================================================
 export const education = [
   {
+    course: 'Educação Física (Bacharelado)',
+    institution: 'UniCesumar',
+    period: 'Cursando',
+    note: 'Foco em biomecânica e fisiologia.',
+  },
+  {
     course: 'Nutrição',
     institution: 'UniCesumar',
     period: 'Cursando',
-    note: 'Foco em saúde, alimentação e rotina.',
-  },
-  {
-    course: 'Educação Física',
-    institution: 'Curso Livre',
-    period: 'Cursando',
-    note: 'Movimento, treino e acompanhamento de pessoas.',
+    note: 'Foco em sinergia metabólica e hábitos.',
   },
 ]
 
