@@ -1,14 +1,14 @@
 // =============================================================
 // CONTEÚDO DO PORTFÓLIO — Renan Nunes Pacheco
-// Edite aqui pra atualizar o site focado em Educação Física.
+// Conteúdo do currículo profissional.
 // =============================================================
 
 export const profile = {
   name: 'Renan Pacheco',
   fullName: 'Renan Nunes Pacheco',
   initials: 'RP',
-  title: 'Currículo',
-  tagline: 'Currículo profissional',
+  title: 'Tecnologia, suporte e automação',
+  tagline: 'Soluções digitais com visão prática de negócio',
   location: 'Vale do Anari, RO — Brasil',
   email: 'renan2pacheco@gmail.com',
   whatsapp: {
@@ -28,28 +28,28 @@ export const profile = {
 // Hero — texto exibido na capa
 export const hero = {
   greeting: 'Olá, eu sou',
-  subtitle: 'Educação Física | Nutrição',
+  subtitle: 'Suporte técnico | Desenvolvimento web | Automação com IA',
   description:
-    'Foco em musculação prática, reabilitação física adaptada, atendimento de populações especiais e otimização operacional com tecnologia.',
+    'Profissional com experiência em suporte técnico, manutenção de computadores, projetos de engenharia e criação de soluções digitais. Em formação contínua em tecnologia, produto e automação.',
   ctaPrimary: 'Experiência',
   ctaSecondary: 'Baixar CV',
-  availableBadge: 'Disponível como Instrutor / Personal',
+  availableBadge: 'Disponível para oportunidades remotas e presenciais',
 }
 
 // Sobre — texto corrido, sem repetir skills
 export const about = {
-  intro: 'Saúde e Movimento.',
+  intro: 'Tecnologia aplicada a problemas reais.',
   paragraphs: [
-    'Estudante de Bacharelado em Educação Física e Nutrição na UniCesumar. Praticante há 8 anos de musculação, atuo há 4 anos com atendimento personalizado, montagem de treinos, hipertrofia e emagrecimento.',
-    'Especializado na prescrição adaptada para populações especiais (idosos, obesos e limitações articulares), garantindo biomecânica correta e segurança.',
-    'Diferencial prático em vendas, negociação direta e atendimento ao cliente. Utilizo Inteligência Artificial para agilizar a criação de rotinas administrativas, planilhas avançadas de progresso e design gráfico promocional (Canva/Figma).'
+    'Atuo com suporte técnico, manutenção e configuração de computadores, atendimento a usuários e organização de fluxos de trabalho.',
+    'Desenvolvo soluções digitais com Python, TypeScript, React, FastAPI, SQLite, Git e Linux. Meu principal projeto é o FOKUS, uma plataforma de treino e nutrição com backend, frontend, aplicativo Android, GPS, sincronização offline e automações.',
+    'Também tenho experiência com projetos de engenharia civil, desenho técnico, relacionamento com clientes, vendas e criação de materiais digitais. Busco oportunidades em suporte técnico, desenvolvimento web, automação, QA e operações de tecnologia.'
   ],
   qualities: [
-    'Atendimento & Vendas',
-    'Biomecânica & Segurança',
-    'Idosos & Limitados Físicos',
-    'Automação por IA',
-    'Design Gráfico (Redes)',
+    'Suporte técnico',
+    'Desenvolvimento web',
+    'Automação com IA',
+    'Organização de processos',
+    'Atendimento e comunicação',
   ],
 }
 
@@ -68,38 +68,38 @@ export const navLinks = [
 export const skills = [
   // --- Em uso atual (daily driver) ---
   {
-    name: 'Prescrição de Treino',
-    description: 'Periodização científica',
-    iconKey: 'word',
+    name: 'Python & FastAPI',
+    description: 'APIs, automações e backend',
+    iconKey: 'python',
     current: true,
   },
   {
-    name: 'Biomecânica Aplicada',
-    description: 'Segurança e correções físicas',
-    iconKey: 'vscode',
+    name: 'React & TypeScript',
+    description: 'Interfaces web e produtos digitais',
+    iconKey: 'typescript',
     current: true,
   },
   {
-    name: 'Populações Especiais',
-    description: 'Idosos, obesos e limitação de articulações',
-    iconKey: 'googledocs',
+    name: 'Suporte técnico',
+    description: 'Manutenção e atendimento a usuários',
+    iconKey: 'windows',
     current: true,
   },
   {
-    name: 'Atendimento & Vendas',
-    description: 'Comunicação e captação de alunos',
-    iconKey: 'opencode',
+    name: 'Linux & Git',
+    description: 'Ambiente, versionamento e deploy',
+    iconKey: 'cachyos',
     current: true,
   },
   {
-    name: 'Inteligência Artificial',
-    description: 'Automação de rotinas com IA',
+    name: 'Automação e IA',
+    description: 'Agentes, MCP e integração de ferramentas',
     iconKey: 'chatgpt',
     current: true,
   },
   {
-    name: 'Design Gráfico & Social',
-    description: 'Materiais visuais no Figma/Canva',
+    name: 'Projetos digitais',
+    description: 'FOKUS: produto web e aplicativo Android',
     iconKey: 'figma',
     current: true,
   },
@@ -117,31 +117,31 @@ export const skills = [
 // =============================================================
 export const competencies = [
   {
-    name: '2022 - Presente: Atendimento & Prescrição',
+    name: 'Suporte técnico e manutenção',
     description:
-      '4 anos de atendimento personalizado e acompanhamento prático na montagem de rotinas p/ hipertrofia e emagrecimento.',
-    tags: ['Personal', 'Treinamento', 'Acompanhamento'],
+      'Manutenção, configuração e suporte a computadores, redes básicas e usuários.',
+    tags: ['Suporte', 'Hardware', 'Atendimento'],
     color: 'yellow',
   },
   {
-    name: '2023 - Presente: Populações Especiais',
+    name: 'Projetos de engenharia civil',
     description:
-      'Fortalecimento e treino adaptado com excelente taxa de adesão para idosos, obesos e reabilitação de articulações.',
-    tags: ['Segurança', 'Idosos', 'Adaptação'],
+      'Desenho técnico, interpretação, organização e apoio à elaboração de projetos para prefeituras.',
+    tags: ['AutoCAD', 'Civil 3D', 'Projetos'],
     color: 'pink',
   },
   {
-    name: '2022 - Presente: Vendas & Negociação',
+    name: 'Freelancer — soluções digitais',
     description:
-      'Atuação ativa no relacionamento com o cliente, fechamento de planos personalizados e pós-atendimento dinâmico.',
-    tags: ['Vendas', 'Atendimento', 'Fidelização'],
+      'Criação de sites, dashboards, sistemas personalizados, automações e integrações.',
+    tags: ['Web', 'Automação', 'SaaS'],
     color: 'blue',
   },
   {
-    name: '2024 - Presente: Gestão & Automação IA',
+    name: 'FOKUS — produto digital',
     description:
-      'Criação de artes para redes sociais (Canva/Figma), automações por Inteligência Artificial e controle de dados.',
-    tags: ['Design', 'Social Media', 'Produtividade'],
+      'Plataforma de treino e nutrição com FastAPI, React, Android, SQLite, GPS e sincronização offline.',
+    tags: ['Python', 'React', 'Android'],
     color: 'green',
   },
 ]
